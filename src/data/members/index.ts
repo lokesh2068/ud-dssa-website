@@ -2,17 +2,18 @@
 // Import member portfolios here as they are created
 // Example: import { memberName } from './officers/member-name';
 import type { MemberPortfolio } from '@/types/member';
+import { Lokesh } from './members/Lokesh';
 
 // Import member portfolios here
 // TODO: Add member portfolio imports as they are created
 // Example:
-// import { tejasPawar } from './officers/tejas-pawar';
+// import { Lokesh } from './members/Lokesh';
 // import { johnDoe } from './members/john-doe';
 // import { janeSmith } from './alumni/jane-smith';
 
 // Combine all members
 export const allMembers: MemberPortfolio[] = [
-  // Add imported members here
+  Lokesh
   // Example: tejasPawar, johnDoe, janeSmith,
 ];
 
